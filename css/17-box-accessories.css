@@ -1,0 +1,39 @@
+/* ===== أسماء المكوّنات الأساسية + الكونتر + الاكسسوارات ===== */
+#pickMenu .pm-head{font:700 11.5px 'Cairo',sans-serif;color:var(--n-mute,#64748B);padding:6px 8px 2px}
+#pickMenu .pm-empty{font:500 12px 'Cairo',sans-serif;color:var(--n-mute,#64748B);padding:6px 10px 8px;line-height:1.6}
+#pickMenu .pm-row{display:flex;align-items:center}
+#pickMenu .pm-row>button:first-child{flex:1}
+#pickMenu .pm-x{width:auto;flex:none;padding:6px 9px;color:#C0392B;font-size:13px}
+#pickMenu .pm-edit{margin-top:6px;border-top:1px solid var(--n-line,#E2E8F0);border-radius:0 0 8px 8px;text-align:center;color:var(--n-blue,#2563EB);font-weight:700}
+#pickMenu .pm-edrow{display:flex;gap:4px;align-items:center;margin-bottom:5px}
+#pickMenu .pm-edrow input{flex:1;min-width:0;background:var(--n-card,#fff);color:var(--n-ink,#0F1E3D);border:1px solid var(--n-line,#E2E8F0);border-radius:8px;padding:7px 8px;font:inherit}
+#pickMenu .pm-save{margin-top:6px;text-align:center;font-weight:700}
+
+.calc2 .boxkind-field{grid-column:span 2}
+.calc2 .boxkind-row{padding:3px}
+.calc2 .boxkind-row .type-btn{flex:1;padding:6px 10px;font-size:13px}
+
+.calc2 .sec-head{padding:4px 8px 6px}
+.calc2 .sec-head h3{margin:0;font:800 14px 'Cairo','Tajawal',sans-serif;color:var(--m-navy,#0B2A5B)}
+.calc2 table.mini th:nth-child(n){width:auto}
+.calc2 table.mini th:nth-child(1){width:30px}
+.calc2 .acc-card table.mini th:nth-child(7){width:30px}
+.calc2 table.mini th:nth-child(2){width:28%}
+/* جدول الكونتر: 9 أعمدة بعرض مناسب لكل عمود */
+.calc2 .counter-card table.mini{min-width:940px;table-layout:fixed}
+.calc2 .counter-card table.mini th:nth-child(1){width:34px}
+.calc2 .counter-card table.mini th:nth-child(2){width:16%}
+.calc2 .counter-card table.mini th:nth-child(3){width:12%}
+.calc2 .counter-card table.mini th:nth-child(4),.calc2 .counter-card table.mini th:nth-child(5){width:8%}
+.calc2 .counter-card table.mini th:nth-child(6),.calc2 .counter-card table.mini th:nth-child(7){width:9%}
+.calc2 .counter-card table.mini th:nth-child(8){width:12%}
+.calc2 .counter-card table.mini th:nth-child(9){width:13%}
+.calc2 .counter-card table.mini th:nth-child(10){width:38px}
+.calc2 .counter-card table.mini td,.calc2 .counter-card table.mini th{padding-inline:6px}
+.calc2 .counter-card table.mini td input{width:100%;min-width:0;text-align:center}
+.calc2 .counter-card table.mini td.line-total{font-weight:700;white-space:nowrap;padding-inline:10px}
+.calc2 .counter-card .table-wrap{overflow-x:auto}
+.calc2 .sec-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.calc2 .card-total{font:600 13px 'Cairo','Tajawal',sans-serif;color:var(--m-mute,#64748B)}
+.calc2 .card-total b{color:var(--m-blue,#2563EB);font-size:15px;direction:ltr;display:inline-block}
+@media (max-width:700px){.calc2 table.mini{min-width:560px}}

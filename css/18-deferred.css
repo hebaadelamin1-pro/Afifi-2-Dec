@@ -1,0 +1,9 @@
+/* ===== الدفعات الآجلة والعدّ التنازلي ===== */
+.defer-chip{display:inline-block;padding:2px 10px;border-radius:999px;font:700 11.5px 'Cairo','Tajawal',sans-serif;background:#E8F0FE;color:#1D4ED8;white-space:nowrap}
+.defer-chip.soon{background:#FEF3C7;color:#B45309}
+.defer-chip.today{background:#FFEDD5;color:#C2410C}
+.defer-chip.late{background:#FEE2E2;color:#B91C1C}
+.collect-deferred{border:0;border-radius:10px;padding:5px 12px;background:#12A150;color:#fff;font:700 12px 'Cairo','Tajawal',sans-serif;cursor:pointer}
+.collect-deferred:hover{filter:brightness(.92)}
+.dues-card{margin-bottom:14px}
+.dues-card .coll-toolbar b{font:800 14px 'Cairo','Tajawal',sans-serif}

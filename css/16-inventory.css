@@ -1,0 +1,20 @@
+/* 16 — المخزون */
+.inv-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-bottom:18px}
+.inv-k{background:#fff;border:1px solid var(--m-line);border-radius:16px;padding:16px 18px;display:flex;flex-direction:column;gap:6px;box-shadow:var(--m-shadow,0 1px 3px rgba(15,35,80,.06))}
+.inv-k span{font-size:12.5px;color:var(--m-mute);font-weight:600}
+.inv-k b{font-size:24px;color:var(--m-navy);font-weight:800;direction:ltr;text-align:right}
+.inv-k b small{font-size:12px;color:var(--m-mute);font-weight:700}
+.inv-k em{font-style:normal;font-size:11.5px;color:var(--m-mute)}
+.inv-k.bad{background:var(--m-due-soft);border-color:#FBC7D2}.inv-k.bad b{color:var(--m-due)}
+.inv-k.good{background:var(--m-ok-soft);border-color:#BDE8D3}.inv-k.good b{color:var(--m-ok)}
+.inv-card{margin-bottom:18px}
+.inv-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.inv-head h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+.inv-tools{display:flex;gap:8px;flex-wrap:wrap}
+.inv-tbl td,.inv-tbl th{white-space:nowrap}
+.inv-tbl .num{direction:ltr;text-align:right;font-variant-numeric:tabular-nums}
+.inv-need{width:110px;padding:7px 10px;border:1px solid var(--m-line);border-radius:10px;font:inherit;direction:ltr;text-align:right}
+.inv-src{display:block;font-size:10.5px;color:var(--m-mute);margin-top:2px}
+.inv-miss{color:var(--m-due);font-weight:800}
+.inv-empty{text-align:center;padding:26px!important;color:var(--m-mute)}
+.inv-hint{font-size:12px;color:var(--m-mute);margin:-4px 0 10px}
